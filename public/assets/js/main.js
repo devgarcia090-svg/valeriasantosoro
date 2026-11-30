@@ -103,17 +103,17 @@ var CONFIG = {
      livepriceofgold.com y goldpricedata.com.                            */
 
   precios: {
-    oro24:     107.54,   // 999
-    oro22:      98.60,   // 916
-    oro18:      80.73,   // 750
-    oro14:      62.97,   // 585
-    oro9:       40.37,   // 375
-    plata925:    1.19    // plata de ley
+    oro24:     107.84,   // 999
+    oro22:      98.88,   // 916
+    oro18:      80.96,   // 750
+    oro14:      63.15,   // 585
+    oro9:       40.48,   // 375
+    plata925:    1.18    // plata de ley
   },
 
   // Fecha de la última actualización, como se quiere que se lea.
   // Vacío = no se muestra la línea "Actualizado el ...".
-  fechaPrecios: '29/11/2026',
+  fechaPrecios: '30/11/2026',
 
   /* --- Textos del WhatsApp --------------------------------------------- */
 
