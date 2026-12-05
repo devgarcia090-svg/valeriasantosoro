@@ -35,16 +35,16 @@
 
 ## Cotización del oro
 
-Actualizada el 04/12/2026. **Es el valor de mercado
+Actualizada el 05/12/2026. **Es el valor de mercado
 del metal puro por gramo, no el precio que paga la tienda.** El importe real se
 fija tras comprobar la pureza y pesar cada pieza, y es menor.
 
-- Oro 24 kt (999): 110,52 €/g
-- Oro 22 kt (916): 101,34 €/g
-- Oro 18 kt (750): 82,97 €/g
-- Oro 14 kt (585): 64,72 €/g
-- Oro 9 kt (375): 41,49 €/g
-- Plata de ley (925): 1,24 €/g
+- Oro 24 kt (999): 112,86 €/g
+- Oro 22 kt (916): 103,48 €/g
+- Oro 18 kt (750): 84,73 €/g
+- Oro 14 kt (585): 66,09 €/g
+- Oro 9 kt (375): 42,36 €/g
+- Plata de ley (925): 1,28 €/g
 
 ## Contacto
 
