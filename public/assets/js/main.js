@@ -103,12 +103,12 @@ var CONFIG = {
      livepriceofgold.com y goldpricedata.com.                            */
 
   precios: {
-    oro24:     110.24,   // 999
-    oro22:     101.08,   // 916
-    oro18:      82.76,   // 750
-    oro14:      64.56,   // 585
-    oro9:       41.38,   // 375
-    plata925:    1.17    // plata de ley
+    oro24:     108.74,   // 999
+    oro22:      99.71,   // 916
+    oro18:      81.64,   // 750
+    oro14:      63.68,   // 585
+    oro9:       40.82,   // 375
+    plata925:    1.16    // plata de ley
   },
 
   // Fecha de la última actualización, como se quiere que se lea.
